@@ -1,0 +1,47 @@
+<?php
+    //// remember change this file to index.php
+
+    //// variable = a reusable container that holds data
+    ////            string, integer, float, boolean
+
+    //// string
+    $name = "Bro";
+    $food = "pizza";
+    $email = "fake123@gmail.com";
+
+    //// integer
+    $age = 21;
+    $users = 2;
+    $quantity = 3;
+
+    //// float
+    $gpa = 2.5;
+    $price = 4.99;
+    $tax = 5.1;
+
+    //// boolean
+    $student = true;
+    $online = false;
+    $for_sale = true;
+
+    //// declare variable but not assign value
+    $total = null;
+
+    //// display variable
+    echo $name;
+
+    //// display text and variable by using placeholder {}
+    echo"<br> You have ordered {$quantity} x {$food}s <br>";
+
+    //// calculation
+    $total = $quantity * $price;
+
+    //// \$ to display symbol $
+    echo"Your total is \${$total} <br>";
+
+    //// boolean is true will display 1
+    echo"Is student: {$student} <br>";
+
+    //// boolean is false will not display anything
+    echo"Online status: {$online} <br>";
+?>

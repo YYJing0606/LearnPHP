@@ -1,0 +1,33 @@
+<?php
+    //// remember change this file to index.php
+
+    /*
+    cookie = Information about a user stored in a user's web-browser
+             targeted advertisements, browsing preferences, and
+             other non-sensitive data
+             like React Native AsyncStorage with expired date
+    */
+
+    //// cookie store associative array, setcookie(key, value, expired time, file path)
+    //// one day has 86400 seconds, "/" means default file path
+    setcookie("fav_food", "pizza", time() + (86400 * 2), "/");
+    setcookie("fav_drink", "coffee", time() + (86400 * 3), "/");
+    setcookie("fav_dessert", "ice cream", time() + (86400 * 4), "/");
+    // setcookie("fav_dessert", "ice cream", time() - 0, "/");      //// to delete cookies, just set time to zero
+    
+    //// in page localhost/website/, right click for Inspect, click Application at top bar
+    //// find http://localhost/ in Cookies to view cookies that stored
+
+    foreach($_COOKIE as $key => $value) {
+        echo"{$key} => {$value} <br>";
+    }
+
+    echo"<br>";
+
+    if (isset($_COOKIE["fav_food"])) {
+        echo"BUY SOME {$_COOKIE["fav_food"]} !!!";
+    }
+    else {
+        echo"I don't know your favorite food";
+    }
+?>

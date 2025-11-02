@@ -1,0 +1,29 @@
+<?php
+    //// remember change this file to index.php
+
+    /*
+    function = write some code once, reuse when you need it
+               type () after function name to invoke
+               ex. add() subtract() multiply() divide()
+    */
+
+    function happy_birthday($name) {
+        echo"Happy Birthday to {$name}! <br>";
+    }
+
+    happy_birthday("YJ");
+    happy_birthday(123);
+    happy_birthday(3.67);
+    happy_birthday(true);
+
+    //-----------------------------------------------------------
+
+    //// two parameters
+    function hypotenuse(float $a, float $b){        //// strict data type
+        $c = sqrt($a ** 2 + $b ** 2);
+        return $c;
+    }
+
+    //// pass two arguments
+    echo hypotenuse(3, 4);
+?>

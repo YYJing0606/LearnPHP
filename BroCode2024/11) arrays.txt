@@ -1,0 +1,19 @@
+<?php
+    //// remember change this file to index.php
+
+    $foods = array("apple", "orange", "banana", "coconut"); //// add elements to array
+   
+    // echo $foods;                     //// can't directly print array
+    echo $foods[0] . "<br>";            //// need access one of the element
+    // $foods[0] = "pineapple";         //// reassign specific position element
+    // array_push($foods, "pineapple"); //// add new elements to array
+    // array_push($foods, "pineapple", "kiwi");
+    // array_pop($foods);               //// remove last element of array
+    // array_shift($foods);             //// remove first element of array
+    // $foods = array_reverse($foods);  //// return new array in reverse order
+    // echo count($foods);              //// count elements in array
+    
+    foreach ($foods as $food) {         //// for each loop iterate all elements
+        echo $food . "<br>";
+    }
+?>

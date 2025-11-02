@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="index.php" method="post">
+        <label>x:<label>
+        <input type="text" name="x"><br>
+
+        <label>y:<label>
+        <input type="text" name="y"><br>
+
+        <label>z:<label>
+        <input type="text" name="z"><br>
+
+        <input type="submit" value="total">
+    </form><br>
+</body>
+</html>
+
+<?php
+    //// remember change this file to index.php
+
+    $x = $_POST["x"];
+    $y = $_POST["y"];
+    $z = $_POST["z"];
+    $total = null;
+
+    // $total = abs($x);            //// absolute value function
+    // $total = round($x);          //// round number
+    // $total = ceil($x);           //// ceiling, round up
+    // $total = floor($x);          //// round down
+    // $total = max($x, $y, $z);
+    // $total = min($x, $y, $z);
+    // $total = sqrt($x);
+    // $total = pow($x, $y);
+    // $total = pi();
+    $total = rand(1, 6);            //// random, rand(minimum, maximum)
+
+    echo $total;
+?>

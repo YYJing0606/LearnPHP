@@ -1,0 +1,37 @@
+<?php
+    //// remember change this file to index.php
+
+    $username = "Bro Code";
+    $text = "   YJ   ";
+    $phone = "123-456-7890";
+    $array = array("Bro", "Code");
+
+    // $username = strtolower($username);       //// to lower case
+    // $username = strtoupper($username);       //// to upper case
+    // $username = trim($text);                 //// remove white space before or after string text
+    // $username = str_pad($username, 20, "0"); //// pad string, srt_pad(string, maximum size, char)
+    // $phone = str_replace("-", "", $phone);   //// replace char, str_replace(target, replace to, string)
+    // $username = strrev($username);           //// reverse string
+    // $username = str_shuffle($username);      //// suffle string
+    // $equals = strcmp($username, "Bro Code"); //// compare string, return 0 if same, 1 or -1 if different
+    // $count = strlen($phone);                 //// count string length
+    // $index = strpos($phone, "-");            //// return index of first specify char in string
+    // $firstname = substr($username, 0, 3);    //// return new sub string, substr(string, from, to)
+    // $lastname = substr($username, 4);        //// substr(string, from)
+    // $fullname = explode(" ", $username);     //// return array with elements that split by specify char, explode(target, string)
+    // $array = implode("-", $array);           //// return string that combine elements in array by specify char, implode(target, string)
+
+    echo $username;
+
+    echo"<br>";
+
+    /*
+    foreach ($fullname as $name) {
+        echo"{$name} <br>";
+    }
+    */
+
+    echo"<br>";
+
+    // echo $array;
+?>

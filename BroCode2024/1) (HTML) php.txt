@@ -1,0 +1,67 @@
+<?php                       //// open with <?php, end with ? >
+    //// remember change this file to index.php
+
+    //// php file can contain HTML, CSS, JavaScript and PHP
+    //// type ! + Tab to generate boilerplate HTML code
+    
+    /*
+    1) install XAMPP, VS Code
+
+    2) start Apache and MySQL
+
+    3) create folder website in D:\Third Part App\xampp\htdocs
+
+    4) create index.php in D:\Third Part App\xampp\htdocs\website
+
+    5) setup php intelephense
+    click extensions
+    search php intelephense (Ben Mewburn)
+
+    6) setup live server extension
+    click extensions
+    search live server (Ritwick Dey)
+    first one, icon with pink & purple color
+
+    7) setup php server
+    click extensions
+    search php server (brapifra)
+
+    8) open web
+    search localhost/website/ in browser
+
+    9) setup live server web extension
+    open https://chromewebstore.google.com/detail/live-server-web-extension/fiegdmejfepffgpnejdinekhfieaogmj
+    or search live server web extension in browser, icon with pink & purple color
+    click get
+    add extension
+
+    select live server web extension
+    enable live reload
+    for Actual Server Address, copy localhost/website in browser search text areas
+    e.g. Actual Server Address: http://localhost/website/
+
+    for Live Server Address, press Go Live button in VS Code bottom right
+    tab pop out in browser, copy IP Address
+    e.g. Live Server Address: http://127.0.0.1:5500/
+
+    restart browser
+    then change code it will update automatically
+    */
+
+    echo"I love pizza <br>";             //// display text, can add break tag <br>
+    echo"It really good";
+    echo"Hello world!";
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <br>
+    <button>order pizza</button>
+</body>
+</html>

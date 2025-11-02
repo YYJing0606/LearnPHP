@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="index.php" method="post">
+        <label>Enter a country: </label>
+        <input type="text" name="country">
+        <input type="submit">
+    </form>
+</body>
+</html>
+
+<?php
+    //// remember change this file to index.php
+
+    /*
+    associative array = An array made of key=>value pairs
+
+    countries => capitals
+    id => username
+    item => price
+    */
+
+    $capitals = array("USA"=>"Washington D.C.",
+                      "Japan"=>"Kyoto",
+                      "Australia"=>"Canberra",
+                      "India"=>"New Delhi");
+
+    // echo $capitals["USA"] . "<br><br>";      //// use key to retrieve value
+
+    // $capitals["USA"] = "Las Vegas";          //// reassign value by key
+    // $capitals["China"] = "Beijing";          //// add new element
+    // array_pop($capitals);                    //// remove last element of array
+    // array_shift($capitals);                  //// remove first element of array
+    $keys = array_keys($capitals);              //// return new array with all keys
+    $values = array_values($capitals);          //// return new array with all values
+    // $capitals = array_flip($capitals);       //// return new associative array that switch key to value, value to key
+    // $capitals = array_reverse($capitals);    //// return new associative array in reverse order
+    // echo count($capitals);                   //// count elements in array
+
+    echo"<br> Associative array : <br>";
+    foreach ($capitals as $key => $value) {     //// for each loop iterate all elements
+        echo"{$key} => {$value} <br>";
+    }
+
+    echo"<br> Keys array: <br>";
+    foreach ($keys as $key) {
+        echo"{$key} <br>";
+    }
+
+    echo"<br> Values array: <br>";
+    foreach ($values as $value) {
+        echo"{$value} <br>";
+    }
+
+    echo"<br>";
+
+    $capital = $capitals[$_POST["country"]];    
+    echo"The capital is {$capital}";
+?>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="<?php htmlspecialchars($_SERVER["PHP_SELF"]) ?>" method="post">
+        username:<br>
+        <input type="text" name="username">
+        <input type="submit">
+    </form>
+</body>
+</html>
+
+<?php
+    //// remember change this file to index.php
+    
+    /*
+    $_SERVER = SGB that contains headers, paths, and script locations. 
+               The entries in this array are created by the web server.
+               Shows nearly everything you need to know about the current web page env.
+    */
+
+    //// try not comment for each loop and see output, advanced PHP
+    //// for beginner, focus on PHP_SELF => /website/index.php, REQUEST_METHOD => GET
+    //// default request method is get. Change to post when submit something
+    /*
+    foreach ($_SERVER as $key => $value) {
+        echo"{$key} => {$value} <br>";
+    }
+    */
+
+    echo"<br>";
+    //-------------------------------------------------------------------------------------------------------------
+
+    //// Demonstrate $_SERVER["PHP_SELF"]
+    /*
+    In previous lesson, we use <form action="index.php" method="post">
+    However when we rename this index.php to home.php and not update action="index.php" to action="home.php"
+    It will cause a result of Not Found in browser
+    Change manually is inefficient
+    Line 10, $_SERVER["PHP_SELF"] return this php file path
+    But $_SERVER["PHP_SELF"] is vulnerable to something called cross-site script like FILTER_SANITIZE_SPECIAL_CHARS
+    htmlspecialchars() can avoid cross-site scripts
+    */
+
+    //// Demonstrate $_SERVER["REQUEST_METHOD"]
+    //// problem for this to detect has form submmited is can submit form without hitting submit button
+    if (isset($_POST["submit"])) {
+        echo"HELLO <br>";
+    }
+
+    //// $_SERVER["REQUEST_METHOD"] more reliable
+    if ($_SERVER["REQUEST_METHOD"] == "POST") {     //// if has form submit and request method is post
+        echo"HELLO <br>";
+    }
+?>

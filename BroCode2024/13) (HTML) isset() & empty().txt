@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="index.php" method="post">
+        <label>username: </label>
+        <input type="text" name="username"><br>
+        <label>password: </label>
+        <input type="password" name="password"><br>
+        <input type="submit" name="login" value="Log in"><br>
+    </form>
+</body>
+</html>
+
+<?php
+    //// remember change this file to index.php
+
+    //// isset() = Returns TRUE if a variable is declared and not null
+    //// empty() = Returns TRUE if a variable is not declared, false, null, ""
+    
+    //// isset()
+    $food = "pizza";                //// isset() return 1 means true
+    $food = false;                  //// isset() return 1 even set to true or false
+    $food = "";                     //// isset() return 1 even empty string
+    $online = null;                 //// isset() return nothing means false
+
+    echo"isset(): <br>";
+    echo isset($food) . ": Variable is set <br>";
+    echo isset($online) . "Variable is NOT set <br>";
+    echo isset($variable) . "Variable is NOT set <br>";     //// return nothing if not declare variable or assign value
+
+    echo"<br>";
+
+    //// empty()
+    $text = "hello";
+
+    echo"empty(): <br>";
+    echo empty($variable) . ": Variable is empty <br>";
+    echo empty($online) . ": Variable is empty <br>";
+    echo empty($food) . ": Variable is empty <br>";         //// empty() return 1 because empty string
+    echo empty($text) . "Variable is not empty <br>";       //// empty() return nothing
+
+    echo"----------------------------------------------<br>";
+
+    //// $_POST technically is associative array
+    foreach ($_POST as $key => $value) {                    //// keys are name attributes in HTML
+        echo "{$key} => {$value} <br>";                     //// values are value attributes in HTML
+    }
+
+    echo"<br>";
+
+    if (isset($_POST["login"])) {
+        
+        $username = $_POST["username"];
+        $password = $_POST["password"];
+
+        if (empty($username)) {
+            echo"Username is missing";
+        }
+        elseif (empty($password)) {
+            echo"Password is missing";
+        }
+        else {
+            echo"Hello {$username}";
+        }
+    }
+?>

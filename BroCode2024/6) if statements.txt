@@ -1,0 +1,33 @@
+<?php
+    //// remember change this file to index.php
+
+    $hours = 50;
+    $rate = 15;
+    $child = true;
+    $senior = true;
+    $weekly_pay = null;
+
+    if ($hours <= 0) {
+        $weekly_pay = 0;
+    }
+
+    elseif ($senior == true) {
+        $weekly_pay = 0;
+        echo "You too old <br>";
+    }
+
+    elseif ($child) {
+        $weekly_pay = 0;
+        echo "You too young <br>";
+    }
+
+    elseif ($hours <= 40) {
+        $weekly_pay = ($hours * $rate);
+    }
+
+    else {
+        $weekly_pay = (40 * $rate) + (($hours - 40) * ($rate * 1.5));
+    }
+
+    echo "You made \${$weekly_pay} this week";
+?>
